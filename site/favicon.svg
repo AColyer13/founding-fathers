@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Founders and After">
+  <rect width="64" height="64" fill="#1c3144"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#c4a46a" stroke-width="1.5"/>
+  <path d="M18 44V20h8.2c5.4 0 8.6 2.8 8.6 7.1 0 4.4-3.3 7.2-8.7 7.2H23.4V44H18zm5.4-14.2h2.5c2.4 0 3.8-1.2 3.8-3.1s-1.4-3-3.8-3h-2.5v6.1z" fill="#f3eee4"/>
+  <path d="M38 44l7.4-24H51L43.6 44H38z" fill="#c4a46a"/>
+</svg>
