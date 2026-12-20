@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Founders &amp; After: what the American founders actually wrote, set beside later American events.">
+    <title>Founders &amp; After</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script>
+      (function () {
+        var path = location.pathname;
+        if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) {
+          location.replace(path + "/" + location.search + location.hash);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#/">
+          <span class="wordmark-kicker">Documentary edition</span>
+          <span class="wordmark-title">Founders <em>&amp;</em> After</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#/pairings">Pairings</a>
+          <a href="#/founders">Founders</a>
+          <a href="#/themes">Themes</a>
+          <a href="#/sources">Sources</a>
+          <a href="#/catalog">Catalog</a>
+          <a href="#/method">Method</a>
+        </nav>
+        <form class="search-form" role="search" action="#/search" id="search-form">
+          <label class="visually-hidden" for="search-input">Search the wiki</label>
+          <input id="search-input" type="search" name="q" placeholder="Search writings and events" autocomplete="off">
+        </form>
+      </div>
+    </header>
+
+    <div class="filter-bar" id="filter-bar" hidden>
+      <div class="filter-inner">
+        <label>
+          Founder
+          <select id="filter-founder">
+            <option value="">All founders</option>
+          </select>
+        </label>
+        <label>
+          Theme
+          <select id="filter-theme">
+            <option value="">All themes</option>
+          </select>
+        </label>
+        <label>
+          Category
+          <select id="filter-category">
+            <option value="">All categories</option>
+            <option value="founder-writing">Founder writings</option>
+            <option value="later-instrument">Later instruments</option>
+            <option value="documentary-record">Documentary records</option>
+            <option value="concept">Themes</option>
+            <option value="entity">People</option>
+            <option value="synthesis">Syntheses</option>
+          </select>
+        </label>
+        <button type="button" class="text-button" id="clear-filters">Clear filters</button>
+      </div>
+    </div>
+
+    <main id="main" class="site-main" tabindex="-1">
+      <p class="loading">Opening the documentary file…</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>Founders &amp; After sets named texts beside later instruments. It does not invent a founder’s view of what followed.</p>
+      <p>Live edition: <a href="https://acolyer13.github.io/founding-fathers/">acolyer13.github.io/founding-fathers</a></p>
+    </footer>
+
+    <noscript>
+      <p class="noscript">This edition needs JavaScript for search, filters, and hash routes. The source wiki remains in the repository under <code>research/wiki/</code>.</p>
+    </noscript>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
